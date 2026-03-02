@@ -72,8 +72,8 @@ const Hero = () => {
                                     </div>
                                 </div>
                                 <div className="h-56 md.h-64 lg:h-60 xl:h-72 rounded-lg bg-neutral-100 dark:bg-neutral-800 overflow-hidden relative">
-                                    <img src="/images/code-light.png" alt="code snippet" className='w-full h-full object-cover object-left-top dark:hidden' />
-                                    <img src="/images/code-dark.png" alt="code snippet" className='w-full h-full object-cover object-left-top dark:block' />
+                                    <img src="../public/images/code-light.png" alt="code snippet" className='w-full h-full object-cover object-left-top dark:hidden' />
+                                    <img src="../public/images/code-dark.png" alt="code snippet" className='w-full h-full object-cover object-left-top dark:block' />
                                     <div className="absolute bottom-4 right-4">
                                         <div className="w-12 h-12 lg:w-14 lg:h-14 rounded-full bg-gradient-to-r from-amber-500 to-indigo-900 flex items-center justify-center text-white shadow-lg animate-pulse">
                                             <i className="bx bx-brightness-half text-xl lg:text-2xl" />
